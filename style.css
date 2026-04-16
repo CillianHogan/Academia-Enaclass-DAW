@@ -1,0 +1,36 @@
+/* Colores corporativos de Enaclass */
+.color-morado-principal {
+    background-color: #8e44ad;
+}
+
+.texto-lila {
+    color: #8e44ad;
+}
+
+.boton-naranja-acceso {
+    background-color: #e67e22;
+    transition: 0.3s;
+}
+
+.boton-naranja-acceso:hover {
+    background-color: #d35400;
+}
+
+/* Estilo para las tarjetas de servicios */
+.caja-blanca-servicio {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border-bottom: 4px solid #e67e22;
+}
+
+/* Imagen de fondo */
+.bloque-portada {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                      url('imagenes/Alumnos_estudiando.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Para que se mantenga fijo al hacer scroll */
+    min-height: 400px;
+}
